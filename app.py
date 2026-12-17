@@ -5,7 +5,7 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title='IDS | Research Observatory', page_icon='🛡️', layout='wide')
-ROOT = Path(__file__).resolve().parent / 'advanced_ids_results'
+ROOT = Path(__file__).resolve().parent
 NAMES = {'RF':'Random Forest','ExtraTrees':'Extra Trees','HistGB':'Histogram Gradient Boosting','LR':'Logistic Regression','IF':'Isolation Forest','OCSVM':'One-Class SVM','MLP':'MLP Reconstruction','SoftVote':'Soft Voting','FewShotStack':'Few-Shot Stacking'}
 GROUPS = {k:'Supervised' for k in ['RF','ExtraTrees','HistGB','LR']} | {k:'Novelty detection' for k in ['IF','OCSVM','MLP']}
 METRICS = {'f1':'F1-score','accuracy':'Accuracy','precision':'Precision','recall':'Recall','auc':'ROC-AUC','balanced_accuracy':'Balanced accuracy','ap':'Average precision','mcc':'MCC','fpr':'False-positive rate'}
